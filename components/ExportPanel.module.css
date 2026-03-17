@@ -1,0 +1,57 @@
+.exportPanel { display: flex; flex-direction: column; gap: 8px; }
+
+.panelTitle {
+  font-size: 10px; font-family: 'DM Mono', monospace;
+  text-transform: uppercase; color: var(--muted);
+  margin-bottom: 4px; letter-spacing: 0.06em;
+}
+
+.platformList { display: flex; flex-direction: column; gap: 5px; margin-bottom: 4px; }
+
+.platRow {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 10px; border-radius: 7px;
+  background: var(--bg3); font-size: 12px;
+  cursor: pointer; transition: background 0.12s;
+  border: 1px solid transparent;
+}
+.platRow:hover { background: rgba(200,241,53,0.07); }
+.platSelected { border-color: rgba(200,241,53,0.3); background: rgba(200,241,53,0.05); }
+.platIcon { font-size: 14px; }
+.platLabel { flex: 1; }
+.platCheck { color: var(--accent); font-size: 11px; }
+
+.progressSection { margin: 4px 0; }
+.progressOuter { height: 3px; background: var(--bg3); border-radius: 2px; overflow: hidden; margin-bottom: 6px; }
+.progressInner { height: 100%; background: var(--accent); border-radius: 2px; transition: width 0.3s ease; }
+.progressLabel { font-size: 11px; font-family: 'DM Mono', monospace; color: var(--muted2); }
+
+.errorNote {
+  font-size: 12px; color: var(--red); line-height: 1.5;
+  background: rgba(255,92,92,0.08); border-radius: 6px;
+  padding: 8px 10px; border: 1px solid rgba(255,92,92,0.2);
+}
+
+.exportBtn {
+  width: 100%; padding: 11px; font-size: 13px; font-weight: 700;
+  background: var(--accent); color: var(--bg);
+  border: none; border-radius: var(--radius);
+  cursor: pointer; transition: all 0.15s;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  font-family: 'Syne', sans-serif;
+}
+.exportBtn:hover:not(:disabled) { background: var(--accent2); transform: translateY(-1px); }
+.exportBtn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+.exportBtnDone { background: #1D9E75; }
+.exportBtnDone:hover:not(:disabled) { background: #0F6E56; }
+
+.successNote {
+  font-size: 11px; color: var(--teal);
+  text-align: center; font-weight: 500;
+}
+
+.disclaimer {
+  font-size: 10px; color: var(--muted);
+  text-align: center; line-height: 1.5;
+  margin-top: 2px;
+}
